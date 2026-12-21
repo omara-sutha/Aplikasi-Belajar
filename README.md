@@ -1,3 +1,6 @@
+📥 **[Download Kiko Matematika v0.1.0 (.apk)](https://github.com/omara-sutha/Aplikasi-Belajar/releases/latest)**
+
+
 # Kiko Matematika
 
 Aplikasi belajar matematika interaktif berbasis **HTML, CSS, dan JavaScript** yang dikemas menjadi aplikasi native lintas platform (Android & Desktop) menggunakan **Tauri v2**. Dirancang ringan, ramah perangkat mobile, dan dapat berjalan **100% offline** tanpa koneksi internet.
