@@ -1,5 +1,5 @@
-📥 **[Download Kiko Matematika v0.1.0 (.apk)](https://github.com/omara-sutha/Aplikasi-Belajar/releases/latest)**
-
+📥 **[Download Kiko Matematika v0.1.0 (.apk)](https://github.com/omara-sutha/Aplikasi-Belajar/releases/latest)**  
+🌐 **[Buka Versi Web (Langsung di Browser)](https://omara-sutha.github.io/Aplikasi-Belajar/)**
 
 # Kiko Matematika
 
