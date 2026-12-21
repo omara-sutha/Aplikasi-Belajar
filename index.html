@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1329">
+  <link rel="manifest" href="manifest.json">
+  <title>Kiko Matematika - Perkalian & Pembagian Susun</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <main class="app-container">
+    <!-- 1. HEADER: Tombol Kembali, Progress Bar, Streak & XP -->
+    <header class="header">
+      <button class="btn-icon hidden" id="homeBtn" title="Kembali ke Menu">←</button>
+      <div class="progress-wrapper hidden" id="progressWrapper">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+      <div class="stats-group">
+        <div class="streak-badge" id="streakBadge">🔥 0</div>
+        <div class="xp-badge" id="xpBadge">⭐ 0 XP</div>
+      </div>
+    </header>
+
+    <!-- 2. MENU PILIH LEVEL (HOME) -->
+    <section class="home-area" id="homeArea">
+      <div class="home-hero">
+        <!-- Maskot Utama di Menu -->
+        <div class="mascot-hero">
+          <svg viewBox="0 0 100 100" class="hero-svg">
+            <defs>
+              <linearGradient id="botGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#3b82f6" />
+                <stop offset="100%" stop-color="#1d4ed8" />
+              </linearGradient>
+            </defs>
+            <circle cx="50" cy="50" r="45" fill="#1e293b" stroke="#3b82f6" stroke-width="3"/>
+            <rect x="47" y="10" width="6" height="15" rx="3" fill="#fbbf24"/>
+            <circle cx="50" cy="8" r="6" fill="#ef4444"/>
+            <rect x="25" y="22" width="50" height="42" rx="14" fill="url(#botGrad)"/>
+            <rect x="31" y="28" width="38" height="22" rx="8" fill="#0f172a"/>
+            <circle cx="42" cy="39" r="6" fill="#60a5fa"/>
+            <circle cx="42" cy="39" r="2" fill="#ffffff"/>
+            <circle cx="58" cy="39" r="6" fill="#60a5fa"/>
+            <circle cx="58" cy="39" r="2" fill="#ffffff"/>
+            <path d="M 44 54 Q 50 59 56 54" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <circle cx="34" cy="46" r="3" fill="#f43f5e" opacity="0.6"/>
+            <circle cx="66" cy="46" r="3" fill="#f43f5e" opacity="0.6"/>
+            <rect x="16" y="42" width="8" height="18" rx="4" fill="#fbbf24"/>
+            <polygon points="16,60 20,68 24,60" fill="#f97316"/>
+          </svg>
+        </div>
+        <div class="home-header">
+          <h1>Kiko Matematika</h1>
+          <p>Petualangan Hitung Bersusun bersama Kiko! Selesaikan setiap level untuk membuka level baru.</p>
+        </div>
+      </div>
+
+      <div class="topic-list" id="topicList"></div>
+      <button class="btn-reset" id="resetBtn">🔄 Reset Progres (XP, Streak & Level)</button>
+    </section>
+
+    <!-- 3. AREA BELAJAR -->
+    <section class="study-area hidden" id="studyArea">
+      <div class="mascot-status-container" id="mascotStatusContainer"></div>
+
+      <div class="card" id="cardArea">
+        <span class="badge-type" id="cardType">MATERI</span>
+        <h1 class="card-title" id="cardTitle">Judul Kartu</h1>
+        <p class="card-text" id="cardText">Isi materi atau pertanyaan akan muncul di sini.</p>
+        <div class="math-visual hidden" id="cardVisual"></div>
+      </div>
+
+      <div class="actions" id="actionsArea"></div>
+
+      <div class="feedback hidden" id="feedbackArea">
+        <p id="feedbackText"></p>
+        <button class="btn btn-next" id="nextBtn">Lanjut</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch((err) => {
+          console.error("Gagal mendaftarkan Service Worker:", err);
+        });
+      });
+    }
+  </script>
+</body>
+</html>

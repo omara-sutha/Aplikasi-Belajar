@@ -1,0 +1,103 @@
+[
+  {
+    "type": "learn",
+    "title": "4 Langkah Porogapit",
+    "text": "Berbeda dengan perkalian, porogapit dimulai dari angka PALING KIRI:\n1. Bagi\n2. Kalikan kembali hasilnya\n3. Kurangkan\n4. Turunkan angka berikutnya.",
+    "visual": {
+      "kind": "div",
+      "divisor": "4",
+      "quotient": "21",
+      "dividend": "84",
+      "steps": ["8", "04", "4", "0"]
+    }
+  },
+  {
+    "type": "quiz",
+    "title": "Latihan #1",
+    "text": "Untuk menghitung pembagian berikut, langkah pertama yang benar adalah...",
+    "visual": {
+      "kind": "div",
+      "divisor": "4",
+      "quotient": "?",
+      "dividend": "84"
+    },
+    "options": [
+      "4 ÷ 4 = 1",
+      "8 ÷ 4 = 2",
+      "84 - 4 = 80",
+      "8 × 4 = 32"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mulai dari angka paling kiri (puluhan), yaitu 8 ÷ 4 = 2."
+  },
+  {
+    "type": "quiz",
+    "title": "Latihan #2",
+    "text": "Berapakah hasil akhir dari porogapit berikut?",
+    "visual": {
+      "kind": "div",
+      "divisor": "4",
+      "quotient": "??",
+      "dividend": "84",
+      "steps": ["8", "04"]
+    },
+    "options": ["12", "20", "21", "24"],
+    "correctIndex": 2,
+    "explanation": "8 ÷ 4 = 2, lalu turunkan 4 dan 4 ÷ 4 = 1. Hasilnya 21."
+  },
+  {
+    "type": "learn",
+    "title": "Jika Angka Kiri Tidak Habis Dibagi",
+    "text": "Contoh 75 ÷ 3:\n• 7 ÷ 3 paling dekat adalah 2 (2 × 3 = 6)\n• Sisa 7 - 6 = 1, lalu turunkan 5 menjadi 15\n• 15 ÷ 3 = 5\nJadi hasilnya 25.",
+    "visual": {
+      "kind": "div",
+      "divisor": "3",
+      "quotient": "25",
+      "dividend": "75",
+      "steps": ["6", "15", "15", "0"]
+    }
+  },
+  {
+    "type": "quiz",
+    "title": "Latihan #3",
+    "text": "Pada pembagian 72 ÷ 3, setelah menghitung 6 dari 2 × 3 lalu mengurangkan 7 - 6, angka berapa yang akan dibagi 3 selanjutnya?",
+    "visual": {
+      "kind": "div",
+      "divisor": "3",
+      "quotient": "2?",
+      "dividend": "72",
+      "steps": ["6", "??"]
+    },
+    "options": ["2", "6", "12", "22"],
+    "correctIndex": 2,
+    "explanation": "Sisa 7 - 6 = 1, lalu angka 2 turun mendampinginya sehingga menjadi 12."
+  },
+  {
+    "type": "quiz",
+    "title": "Latihan #4",
+    "text": "Berapakah hasil dari pembagian susun 72 ÷ 3?",
+    "visual": {
+      "kind": "div",
+      "divisor": "3",
+      "quotient": "??",
+      "dividend": "72"
+    },
+    "options": ["22", "23", "24", "26"],
+    "correctIndex": 2,
+    "explanation": "7 ÷ 3 = 2 sisa 1. Turunkan 2 jadi 12, lalu 12 ÷ 3 = 4. Hasilnya 24."
+  },
+  {
+    "type": "quiz",
+    "title": "Latihan #5",
+    "text": "Berapakah hasil dari pembagian susun 96 ÷ 4?",
+    "visual": {
+      "kind": "div",
+      "divisor": "4",
+      "quotient": "??",
+      "dividend": "96"
+    },
+    "options": ["22", "24", "26", "28"],
+    "correctIndex": 1,
+    "explanation": "9 ÷ 4 = 2 sisa 1. Turunkan 6 jadi 16, lalu 16 ÷ 4 = 4. Hasilnya 24."
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "type": "learn",
+    "title": "Aturan 2 Digit × 2 Digit",
+    "text": "Perkalian 2 digit dikerjakan dalam 2 tahap:\n1. Kalikan bilangan atas dengan SATUAN bawah.\n2. Kalikan bilangan atas dengan PULUHAN bawah (geser 1 kolom ke kiri / tambah 0 di belakang).\n3. Jumlahkan kedua hasilnya."
+  },
+  {
+    "type": "learn",
+    "title": "Contoh: 12 × 13",
+    "text": "• Tahap 1: 12 × 3 = 36\n• Tahap 2: 12 × 10 = 120\n• Jumlahkan: 36 + 120 = 156",
+    "visual": {
+      "kind": "mul",
+      "top": "12",
+      "bottom": "13",
+      "result": "156"
+    }
+  },
+  {
+    "type": "quiz",
+    "title": "Latihan #1",
+    "text": "Untuk menghitung 23 × 14, berapakah hasil tahap pertama (23 × 4)?",
+    "visual": {
+      "kind": "mul",
+      "top": "23",
+      "bottom": "14",
+      "result": "???"
+    },
+    "options": ["82", "92", "96", "102"],
+    "correctIndex": 1,
+    "explanation": "3 × 4 = 12 (tulis 2, simpan 1), lalu 2 × 4 = 8 + 1 = 9. Hasilnya 92."
+  },
+  {
+    "type": "quiz",
+    "title": "Latihan #2",
+    "text": "Setelah mendapat 23 × 4 = 92 dan 23 × 10 = 230, berapa hasil akhir 23 × 14?",
+    "visual": {
+      "kind": "mul",
+      "top": "23",
+      "bottom": "14",
+      "result": "???"
+    },
+    "options": ["312", "322", "332", "342"],
+    "correctIndex": 1,
+    "explanation": "Jumlahkan 92 + 230 = 322."
+  },
+  {
+    "type": "quiz",
+    "title": "Latihan #3",
+    "text": "Hitung hasil dari perkalian berikut:",
+    "visual": {
+      "kind": "mul",
+      "top": "15",
+      "bottom": "12",
+      "result": "???"
+    },
+    "options": ["160", "170", "180", "190"],
+    "correctIndex": 2,
+    "explanation": "15 × 2 = 30 dan 15 × 10 = 150. Maka 30 + 150 = 180."
+  },
+  {
+    "type": "quiz",
+    "title": "Latihan #4",
+    "text": "Hitung hasil dari perkalian berikut:",
+    "visual": {
+      "kind": "mul",
+      "top": "24",
+      "bottom": "15",
+      "result": "???"
+    },
+    "options": ["340", "350", "360", "380"],
+    "correctIndex": 2,
+    "explanation": "24 × 5 = 120 dan 24 × 10 = 240. Maka 120 + 240 = 360."
+  }
+]

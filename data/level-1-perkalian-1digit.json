@@ -1,0 +1,101 @@
+[
+  {
+    "type": "learn",
+    "title": "Perkalian Tanpa Simpanan",
+    "text": "Kalikan dari angka paling kanan (satuan) ke kiri (puluhan). Jika hasil kalinya di bawah 10, langsung tulis angkanya.",
+    "visual": {
+      "kind": "mul",
+      "top": "23",
+      "bottom": "3",
+      "result": "69"
+    }
+  },
+  {
+    "type": "quiz",
+    "title": "Latihan #1",
+    "text": "Berapakah hasil dari perkalian susun berikut?",
+    "visual": {
+      "kind": "mul",
+      "top": "32",
+      "bottom": "2",
+      "result": "??"
+    },
+    "options": ["54", "62", "64", "74"],
+    "correctIndex": 2,
+    "explanation": "2 × 2 = 4 (satuan) dan 3 × 2 = 6 (puluhan). Jadi hasilnya 64."
+  },
+  {
+    "type": "learn",
+    "title": "Perkalian Dengan Simpanan",
+    "text": "Jika hasil kali satuan ≥ 10, tulis angka belakangnya dan simpan angka depannya di atas puluhan. Jangan lupa dijumlahkan setelah mengalikan puluhan.",
+    "visual": {
+      "kind": "mul",
+      "carry": "1",
+      "top": "14",
+      "bottom": "3",
+      "result": "42"
+    }
+  },
+  {
+    "type": "quiz",
+    "title": "Latihan #2",
+    "text": "Pada perkalian susun berikut, angka berapa yang ditulis di satuan dan berapa yang disimpan?",
+    "visual": {
+      "kind": "mul",
+      "top": "26",
+      "bottom": "4",
+      "result": "?"
+    },
+    "options": [
+      "Tulis 4, simpan 2",
+      "Tulis 2, simpan 4",
+      "Tulis 6, simpan 2",
+      "Tulis 0, simpan 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "6 × 4 = 24. Tulis angka belakang (4) di satuan dan simpan angka depan (2) di puluhan."
+  },
+  {
+    "type": "quiz",
+    "title": "Latihan #3",
+    "text": "Berapakah hasil akhir dari perkalian susun berikut?",
+    "visual": {
+      "kind": "mul",
+      "carry": "2",
+      "top": "26",
+      "bottom": "4",
+      "result": "???"
+    },
+    "options": ["84", "94", "104", "124"],
+    "correctIndex": 2,
+    "explanation": "4 × 6 = 24 (tulis 4, simpan 2). Lalu 4 × 2 = 8 + 2 = 10. Hasilnya 104."
+  },
+  {
+    "type": "quiz",
+    "title": "Latihan #4",
+    "text": "Hitung hasil perkalian bersusun berikut:",
+    "visual": {
+      "kind": "mul",
+      "top": "47",
+      "bottom": "3",
+      "result": "???"
+    },
+    "options": ["121", "131", "141", "151"],
+    "correctIndex": 2,
+    "explanation": "7 × 3 = 21 (tulis 1, simpan 2). Lalu 4 × 3 = 12 + 2 = 14. Hasilnya 141."
+  },
+  {
+    "type": "quiz",
+    "title": "Latihan #5",
+    "text": "Berapakah hasil dari 58 × 5?",
+    "visual": {
+      "kind": "mul",
+      "top": "58",
+      "bottom": "5",
+      "result": "???"
+    },
+    "options": ["250", "280", "290", "300"],
+    "correctIndex": 2,
+    "explanation": "8 × 5 = 40 (tulis 0, simpan 4). Lalu 5 × 5 = 25 + 4 = 29. Hasilnya 290."
+  }
+]
