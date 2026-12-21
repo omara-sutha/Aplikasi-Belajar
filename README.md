@@ -56,7 +56,7 @@ Aplikasi-Belajar/
 1. Unduh file **`Kiko-Matematika-v0.1.0.apk`** ke perangkat Android.
 2. Ketuk file `.apk` tersebut untuk memulai instalasi.
 3. Jika muncul peringatan *Install unknown apps*, izinkan sementara untuk File Manager/Browser yang digunakan.
-4. Setelah terpasang, buka aplikasi **Kiko Matematika** dari layar utama dan pilih level belajar yang diinginkan.
+4. Setelah terpasang, buka aplikasi **Kiko Matematika** dari layar utama dan pilih level belajar.
 
 ---
 
